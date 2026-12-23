@@ -8,3 +8,7 @@ dist/
 
 form-submit-persis.md
 .env
+demo/*.wav
+demo/*.mp4
+demo/*.jpg
+demo/audio.txt
